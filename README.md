@@ -1,150 +1,115 @@
 # 👋 Hi, I'm Harikrishna Sureshkumar Pillai
 
 <div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue? style=for-the-badge&logo=linkedin)](https://linkedin.com/in/harikrishnapillai)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:spillaiharikrishna@gmail.com)
-[![Location](https://img.shields.io/badge/Location-Mississauga%2C%20ON-green?style=for-the-badge&logo=google-maps)](https://www.google.com/maps/place/Mississauga,+ON)
 
-</div>
-
----
-
-## 🚀 About Me
-
-I'm a **Strategy & Operations-oriented Technology Business Analyst** with 5+ years of experience driving data-driven decision-making and large-scale platform initiatives within complex, regulated environments. Currently working as a Consultant at CIBC, I specialize in translating complex datasets into executive-ready insights and operationalizing strategy through cross-functional collaboration.
-
-```text
-🎯 Passionate about:  Data Governance | Cloud Platforms | Enterprise Transformation
-💼 Currently: Driving enterprise data initiatives at CIBC
-🏆 Recognition: 3× CIBC Purpose 250 Award Recipient
-📊 Impact: Delivered 30+ enterprise initiatives | 55+ project intake estimations
-```
-
----
-
-## 💻 Technical Arsenal
-
-### Cloud & Data Platforms
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-
-### Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
-![ServiceNow](https://img.shields.io/badge/ServiceNow-000000?style=flat-square&logo=servicenow&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=power-bi&logoColor=black)
-
-### Specializations
-- **Azure Stack**:  ADF | ADLS Gen2 | IAM
-- **Databricks**:  Unity Catalog | DLT (Delta Live Tables)
-- **Governance**: Regulatory Reporting (OSFI, FINTRAC, EFT) | Metadata Management
-- **Methodologies**: Agile | Waterfall | Scrum
-
----
-
-## 🎯 What I Do
-
-<table>
-<tr>
-<td width="50%">
-
-### 📊 Data & Analytics
-- Transform complex datasets into actionable insights
-- SQL-based analysis for executive decision-making
-- Data governance & compliance standardization
-- Enterprise data platform optimization
-
-</td>
-<td width="50%">
-
-### 🏢 Strategy & Operations
-- Cross-functional stakeholder management
-- Technology advisory & solution evaluation
-- Project intake & resource prioritization
-- Roadmap planning & impact assessment
-
-</td>
-</tr>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://linkedin.com/in/harikrishnapillai">
+        <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+      </a>
+    </td>
+    <td align="center">
+      <a href="mailto:spillaiharikrishna@gmail.com">
+        <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail" alt="Email">
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://www.google.com/maps/place/Mississauga,+ON">
+        <img src="https://img.shields.io/badge/Location-Mississauga%2C%20ON-2ea44f?style=for-the-badge&logo=google-maps" alt="Location">
+      </a>
+    </td>
+  </tr>
 </table>
 
+</div>
+
 ---
 
-## 🏆 Key Achievements
+### 🚀 About Me
 
-```javascript
-const achievements = {
-  awards: "3× CIBC Purpose 250 Award Recipient",
-  projectsDelivered: "30+ enterprise initiatives",
-  estimationsCompleted: "55+ detailed project intakes",
-  stakeholderGroups: "15+ across Engineering, Risk, Compliance",
-  teamImpact: "Mentored 5 analysts | 25% team performance improvement",
-  dataGovernance: "Standardized practices across enterprise"
-};
+I am a **Strategy & Operations-driven Technology Business Analyst** with 5+ years of experience in leading large-scale data platform initiatives within complex, regulated environments. Currently a Consultant at **CIBC**, I specialize in operationalizing strategy through data-driven insights and cross-functional leadership.
+
+> [!NOTE]
+> I bridge the gap between complex engineering requirements and executive strategy, delivering enterprise-grade data solutions that matter.
+
+---
+
+### 💻 Technical Arsenal
+
+<div align="center">
+
+| **Cloud & Data** | **Tools & Devops** | **Governance & Strategy** |
+| :--- | :--- | :--- |
+| ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) | ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white) |
+| ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) | ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) | **Regulatory Reporting** (OSFI, FINTRAC) |
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white) | **Data Governance** (Metadata, Unity Catalog) |
+| ![PowerBI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black) | ![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) | **Agile/Scrum** Methodologies |
+
+</div>
+
+---
+
+### 🎯 What I Do
+
+| 📊 Data & Analytics | 🏢 Strategy & Operations |
+| :--- | :--- |
+| Transforming complex datasets into **executive insights**. | **Technology Advisory** & cross-functional solution evaluation. |
+| SQL-based analysis for **strategic decision-making**. | Managing **stakeholder groups** across Risk, Engineering, & Compliance. |
+| Standardization of **Data Governance** & compliance. | **Roadmap planning** and project intake prioritization. |
+
+---
+
+### 🏆 Key Impact & Achievements
+
+```yaml
+Enterprise_Initiatives: "30+ high-impact projects delivered"
+Project_Intake: "55+ detailed estimations & resource allocations"
+Team_Leadership: "Mentored 5 analysts; boosted team performance by 25%"
+Industry_Recognition: "3x CIBC Purpose 250 Award Recipient"
+Stakeholder_Impact: "Directly advising 15+ Enterprise Stakeholder groups"
 ```
 
 ---
 
-## 📚 Certifications
+### 📚 Certifications & Education
 
 <div align="center">
 
-| Certification | Issuer |
-|--------------|--------|
-| 🏅 **Azure AI Fundamentals (AI-900)** | Microsoft |
-| 🏅 **Azure Data Fundamentals (DP-900)** | Microsoft |
-| 🏅 **Scrum Fundamentals Certified (SFC)** | SCRUMstudy |
+| 🎓 Education | 🏅 Certifications |
+| :--- | :--- |
+| **Post-Graduate Diploma**, Electronics Engineering | **Azure AI Fundamentals (AI-900)** |
+| Centennial College, Toronto | **Azure Data Fundamentals (DP-900)** |
+| **Bachelor of Technology**, ECE | **Scrum Fundamentals Certified (SFC)** |
+| Mahatma Gandhi University, India | |
 
 </div>
 
 ---
 
-## 🎓 Education
-
-**Post-Graduate Diploma** - Electronics Engineering Technology  
-📍 Centennial College, Toronto | 2018 – 2020
-
-**Bachelor of Technology** - Electronics and Communication Engineering  
-📍 Mahatma Gandhi University, India | 2012 – 2016
-
----
-
-## 📈 GitHub Stats
+### 📈 GitHub Stats
 
 <div align="center">
-  
-![Harikrishna's GitHub stats](https://github-readme-stats.vercel.app/api?username=HarikrishnaSPillai&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HarikrishnaSPillai&layout=compact&theme=tokyonight)
+![Stats](https://github-readme-stats.vercel.app/api?username=HarikrishnaSPillai&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=FF7B7B)
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HarikrishnaSPillai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF)
 
 </div>
 
 ---
 
-## 🤝 Let's Connect! 
+### 🤝 Let's Collaborate!
 
-I'm always interested in collaborating on: 
-- 🔹 Enterprise data platform initiatives
-- 🔹 Cloud migration & optimization projects
-- 🔹 Data governance & compliance solutions
-- 🔹 Business intelligence & analytics
+I'm always looking for opportunities to work on:
+- 🔹 **Enterprise Data Platforms** (Azure, Databricks)
+- 🔹 **Cloud Migration & Governance**
+- 🔹 **Operational Strategy & Tech Advisory**
 
-<div align="center">
-
-**💬 Feel free to reach out for collaborations, opportunities, or just a tech chat!**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/harikrishnapillai)
-[![Email](https://img.shields.io/badge/Email-spillaiharikrishna@gmail. com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:spillaiharikrishna@gmail. com)
+[**💬 Send me an Email**](mailto:spillaiharikrishna@gmail.com) • [**💼 Connect on LinkedIn**](https://linkedin.com/in/harikrishnapillai)
 
 ---
 
-*"Transforming data into decisions, strategy into execution"*
-
-![Visitor Count](https://komarev.com/ghpvc/?username=HarikrishnaSPillai&color=blueviolet&style=flat-square)
-
+<div align="center">
+  <i>"Transforming data into decisions, strategy into execution"</i><br>
+  <img src="https://komarev.com/ghpvc/?username=HarikrishnaSPillai&color=blueviolet&style=flat-square" alt="Visitor Count" />
 </div>
